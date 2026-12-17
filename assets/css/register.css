@@ -1,0 +1,219 @@
+/* ==========================================================================
+   MediCare Hospital — Patient Registration
+   Consistent with login.css; page-specific components only.
+   ========================================================================== */
+
+:root {
+  --primary: #1769aa;
+  --primary-dark: #0f5389;
+  --navy: #0d3b66;
+  --accent: #35b6c5;
+  --canvas: #f5f9fc;
+}
+
+body.register-page { background: #fff; }
+
+.register-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 100vh;
+}
+
+/* ---------- Left branding ---------- */
+.register-brand {
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  padding: 60px 8%;
+  background: linear-gradient(145deg, #eaf4fb 0%, var(--canvas) 100%);
+}
+.register-brand::before,
+.register-brand::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+.register-brand::before {
+  width: 420px; height: 420px;
+  left: -190px; top: -190px;
+  background: rgba(23, 105, 170, 0.07);
+}
+.register-brand::after {
+  width: 320px; height: 320px;
+  right: -150px; bottom: -170px;
+  background: rgba(53, 182, 197, 0.10);
+}
+.register-brand-inner { position: relative; z-index: 2; width: 100%; max-width: 540px; margin: 0 auto; }
+.register-brand .brand { margin-bottom: 34px; }
+.register-brand h1 {
+  color: var(--navy);
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  letter-spacing: -0.04em;
+  margin-bottom: 14px;
+}
+.register-brand-lead { color: #51677d; font-size: 1.02rem; max-width: 440px; margin-bottom: 24px; }
+
+.register-illustration {
+  width: 215px; height: 215px;
+  margin: 0 0 28px;
+  animation: register-float 5.5s ease-in-out infinite;
+}
+@keyframes register-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+.register-benefits { list-style: none; padding: 0; margin: 0; }
+.register-benefits li {
+  display: flex; align-items: center; gap: 13px;
+  font-weight: 600; color: var(--navy);
+  margin-bottom: 14px; font-size: 0.94rem;
+}
+.register-benefits i {
+  width: 30px; height: 30px;
+  flex: 0 0 30px;
+  border-radius: 50%;
+  display: grid; place-items: center;
+  background: #fff;
+  color: var(--accent);
+  font-size: 0.8rem;
+  box-shadow: var(--shadow-sm);
+}
+
+/* ---------- Right form ---------- */
+.register-form-side {
+  display: grid;
+  place-items: center;
+  padding: 44px 24px;
+  background: #fff;
+}
+.register-card {
+  width: 100%;
+  max-width: 520px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  padding: 36px 38px;
+  animation: register-fade-in 0.7s var(--ease) both;
+}
+@keyframes register-fade-in {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.register-card h2 { font-size: 1.7rem; margin-bottom: 6px; color: var(--navy); }
+.register-card-subtitle { color: var(--muted); font-size: 0.92rem; margin-bottom: 22px; }
+.register-group-title {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--primary);
+  margin: 4px 0 14px;
+}
+.register-card .form-control,
+.register-card .form-select { min-height: 46px; border-radius: 10px; font-size: 0.92rem; }
+.register-card .form-label { font-size: 0.84rem; margin-bottom: 5px; }
+
+.password-wrap { position: relative; }
+.password-wrap .form-control { padding-right: 46px; }
+.password-toggle {
+  position: absolute;
+  right: 7px; top: 50%;
+  transform: translateY(-50%);
+  width: 34px; height: 34px;
+  border: 0; border-radius: 8px;
+  background: transparent;
+  color: var(--muted);
+  display: grid; place-items: center;
+  font-size: 1rem;
+  z-index: 3;
+  transition: color 0.2s ease, background 0.2s ease;
+}
+.password-toggle:hover { color: var(--primary); background: var(--blue-soft); }
+.password-toggle:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+
+/* Password strength */
+.strength-wrap { margin-top: 9px; }
+.strength-bar {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+}
+.strength-bar span {
+  height: 5px;
+  border-radius: 50px;
+  background: #e7edf4;
+  transition: background-color 0.35s ease, transform 0.35s ease;
+}
+.strength-wrap[data-level="1"] span:nth-child(1) { background: #dc3545; }
+.strength-wrap[data-level="2"] span:nth-child(1),
+.strength-wrap[data-level="2"] span:nth-child(2) { background: #e0a800; }
+.strength-wrap[data-level="3"] span { background: #1a9d5a; }
+.strength-label {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--muted);
+  min-height: 18px;
+}
+.strength-wrap[data-level="1"] .strength-label { color: #b02a37; }
+.strength-wrap[data-level="2"] .strength-label { color: #a4650a; }
+.strength-wrap[data-level="3"] .strength-label { color: #1a7f43; }
+
+.terms-row { display: flex; gap: 10px; align-items: flex-start; margin: 6px 0 18px; font-size: 0.84rem; }
+.terms-row .form-check-input { margin-top: 4px; }
+.terms-row label { color: var(--muted); line-height: 1.5; }
+.terms-row a { font-weight: 600; }
+
+.register-card .btn-medical { width: 100%; min-height: 52px; }
+.register-notice {
+  display: none;
+  border-radius: 10px;
+  padding: 13px 16px;
+  font-size: 0.86rem;
+  margin-top: 16px;
+  line-height: 1.55;
+}
+.register-notice.show { display: block; }
+.register-notice.info { background: var(--blue-soft); border: 1px solid #cfe2f6; color: #0f5389; }
+.register-notice.error { background: #fdecec; border: 1px solid #f5c2c2; color: #b02a37; }
+.register-notice.success { background: #e8f7ee; border: 1px solid #b7e4c7; color: #1a7f43; }
+
+.register-login-link {
+  text-align: center;
+  margin: 22px 0 0;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.register-login-link a { font-weight: 700; }
+.register-back { display: inline-flex; align-items: center; gap: 7px; margin-top: 16px; font-size: 0.84rem; color: var(--muted); }
+.register-back:hover { color: var(--primary); }
+.register-security-note { font-size: 0.74rem; color: #98a5b4; text-align: center; margin-top: 14px; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 991.98px) {
+  .register-split { grid-template-columns: 1fr; }
+  .register-brand { padding: 44px 8%; }
+  .register-brand .brand { margin-bottom: 22px; }
+  .register-brand h1 { font-size: 2.3rem; }
+  .register-illustration { width: 170px; height: 170px; margin-bottom: 20px; }
+  .register-form-side { padding: 40px 20px 60px; }
+}
+
+@media (max-width: 575.98px) {
+  .register-brand { padding: 32px 22px; }
+  .register-brand h1 { font-size: 1.95rem; }
+  .register-illustration { width: 140px; height: 140px; }
+  .register-card { padding: 26px 20px; }
+  .register-card .btn-medical { width: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .register-illustration, .register-card, .strength-bar span { animation: none; transition: none; }
+}

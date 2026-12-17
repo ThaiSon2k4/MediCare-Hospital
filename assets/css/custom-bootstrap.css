@@ -1,0 +1,47 @@
+/* ==========================================================================
+   MediCare Hospital — Bootstrap 5 Customizations
+   Loaded after Bootstrap to override defaults consistently.
+   ========================================================================== */
+
+:root {
+  --bs-primary: #1462c6;
+  --bs-primary-rgb: 20, 98, 198;
+  --bs-body-font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+  --bs-body-color: #223247;
+  --bs-body-line-height: 1.7;
+  --bs-border-radius: 0.75rem;
+  --bs-link-color: #1462c6;
+  --bs-link-hover-color: #0d4ea6;
+}
+
+.btn-primary {
+  --bs-btn-bg: #1462c6;
+  --bs-btn-border-color: #1462c6;
+  --bs-btn-hover-bg: #0d4ea6;
+  --bs-btn-hover-border-color: #0d4ea6;
+  --bs-btn-active-bg: #0d4ea6;
+  --bs-btn-active-border-color: #0d4ea6;
+}
+
+.card {
+  --bs-card-border-radius: 1rem;
+  --bs-card-border-color: #e3eaf2;
+  --bs-card-box-shadow: 0 6px 20px rgba(11, 31, 58, 0.06);
+}
+
+.form-control:focus,
+.form-select:focus {
+  --bs-form-control-focus-color: rgba(20, 98, 198, 0.1);
+  border-color: #1462c6;
+  box-shadow: 0 0 0 4px rgba(20, 98, 198, 0.1);
+}
+
+.nav-tabs .nav-link {
+  color: var(--muted);
+  font-weight: 600;
+}
+.nav-tabs .nav-link.active { color: var(--primary); }
+
+.modal-content { border: 0; border-radius: 1rem; box-shadow: 0 24px 60px rgba(11, 31, 58, 0.2); }
+
+.alert-success { background: #e8f7ee; border-color: #b7e4c7; color: #1a7f43; }

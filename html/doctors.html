@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Meet the specialists at MediCare Hospital. Search doctor profiles by specialty, experience and availability, then book an appointment." />
+  <title>Our Doctors | MediCare Hospital</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link href="../assets/css/custom-bootstrap.css" rel="stylesheet" />
+  <link href="../assets/css/style.css" rel="stylesheet" />
+  <link href="../assets/css/responsive.css" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+        <a class="brand" href="index.html" aria-label="MediCare Hospital home">
+          <span class="brand-mark"><i class="bi bi-heart-pulse-fill"></i></span>
+          <span>MediCare <small>Hospital</small></span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav main-nav ms-auto align-lg-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+            <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+            <li class="nav-item"><a class="nav-link active" href="doctors.html">Doctors</a></li>
+            <li class="nav-item"><a class="nav-link" href="departments.html">Departments</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+          <a href="appointment.html" class="btn-medical header-cta"><i class="bi bi-calendar2-check"></i> Book Appointment</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== HERO BANNER ==================== -->
+    <section class="page-hero has-image doctors-hero">
+      <div class="container">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb mb-3">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Doctors</li>
+          </ol>
+        </nav>
+        <h1>Meet Our Medical Experts</h1>
+        <p>Dedicated Professionals. Exceptional Care. Better Health.</p>
+      </div>
+    </section>
+
+    <!-- ==================== INTRODUCTION ==================== -->
+    <section class="section-padding">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <div class="intro-media" data-animate>
+              <div class="intro-img-wrap">
+                <img src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&w=1200&q=85"
+                     alt="Medical team working together" loading="lazy" />
+              </div>
+              <div class="intro-experience">
+                <span class="icon"><i class="bi bi-people"></i></span>
+                <div><strong data-count="12" data-suffix="+">0</strong><small>Sample Profiles</small></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div data-animate data-delay="100">
+              <span class="eyebrow">Our Medical Team</span>
+              <h2 class="section-title">Meet the People <span class="text-accent">Behind Your Care</span></h2>
+              <p class="text-secondary">
+                At MediCare Hospital, our experienced doctors are committed to providing
+                personalized, compassionate and high-quality healthcare for every patient.
+              </p>
+              <p class="text-secondary">
+                Browse our directory to explore each specialist's experience, qualifications and
+                area of expertise — then book an appointment with the doctor who is right for you.
+              </p>
+              <span class="demo-note mt-2"><i class="bi bi-info-circle"></i> Doctor profiles shown are sample demonstration data.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FEATURED DOCTORS ==================== -->
+    <section class="section-padding bg-canvas">
+      <div class="container">
+        <div class="section-heading center mx-auto text-center" data-animate>
+          <span class="eyebrow">Meet the Specialists</span>
+          <h2 class="section-title">Featured Doctors</h2>
+          <p class="section-subtitle">A selection of professionals from across our medical specialties.</p>
+          <span class="demo-note mt-3"><i class="bi bi-info-circle"></i> Illustrative sample profiles — not verified hospital staff.</span>
+        </div>
+        <div class="row g-4" id="featuredDoctorsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== DOCTOR DIRECTORY ==================== -->
+    <section class="section-padding" id="all-doctors">
+      <div class="container">
+        <div class="section-heading center mx-auto text-center" data-animate>
+          <span class="eyebrow">Find Your Specialist</span>
+          <h2 class="section-title">All Doctors Directory</h2>
+          <p class="section-subtitle">Search, filter and sort our sample doctor profiles to find the right match.</p>
+        </div>
+
+        <div data-animate>
+          <div class="doctor-filters">
+            <div class="service-search" style="max-width:none">
+              <i class="bi bi-search"></i>
+              <input type="search" class="form-control" id="doctorSearch" placeholder="Search by name or specialty..."
+                     aria-label="Search doctors by name" autocomplete="off" />
+            </div>
+            <select class="form-select" id="specialtyFilter" aria-label="Filter by specialty">
+              <option value="all">All Specialties</option>
+              <option value="Cardiology">Cardiology</option>
+              <option value="Neurology">Neurology</option>
+              <option value="Pediatrics">Pediatrics</option>
+              <option value="Dentistry">Dentistry</option>
+              <option value="Orthopedics">Orthopedics</option>
+              <option value="General Medicine">General Medicine</option>
+              <option value="Dermatology">Dermatology</option>
+              <option value="Ophthalmology">Ophthalmology</option>
+              <option value="Obstetrics &amp; Gynecology">Obstetrics &amp; Gynecology</option>
+              <option value="Emergency Medicine">Emergency Medicine</option>
+              <option value="Radiology">Radiology</option>
+              <option value="Internal Medicine">Internal Medicine</option>
+            </select>
+            <select class="form-select" id="experienceFilter" aria-label="Filter by experience">
+              <option value="all">Any Experience</option>
+              <option value="0-9">0 – 9 years</option>
+              <option value="10-14">10 – 14 years</option>
+              <option value="15-19">15 – 19 years</option>
+              <option value="20+">20+ years</option>
+            </select>
+            <select class="form-select" id="availabilityFilter" aria-label="Filter by availability">
+              <option value="all">Any Availability</option>
+              <option value="available">Available</option>
+              <option value="fully-booked">Fully Booked</option>
+              <option value="on-leave">On Leave</option>
+            </select>
+          </div>
+
+          <div class="doctor-filter-actions">
+            <select class="form-select" id="doctorSort" style="max-width:280px" aria-label="Sort doctors">
+              <option value="name-asc">Sort: Name (A – Z)</option>
+              <option value="name-desc">Sort: Name (Z – A)</option>
+              <option value="experience-desc">Sort: Experience (High – Low)</option>
+              <option value="experience-asc">Sort: Experience (Low – High)</option>
+            </select>
+            <button class="btn-outline-blue js-clear-doctor-filters" type="button">
+              <i class="bi bi-arrow-counterclockwise"></i> Clear All Filters
+            </button>
+          </div>
+
+          <p class="results-count" id="doctorCount" aria-live="polite">Showing 12 of 12 doctors</p>
+          <span class="demo-note" style="margin-bottom:20px">
+            <i class="bi bi-info-circle"></i> Availability is demonstration data until connected to a real scheduling system.
+          </span>
+
+          <div class="row g-4" id="doctorsGrid"></div>
+
+          <div class="no-results" id="noDoctors">
+            <i class="bi bi-x-circle"></i>
+            <h5>No doctors found</h5>
+            <p>No profile matches your current search and filters. Try broadening your criteria.</p>
+            <button class="btn-medical js-clear-doctor-filters" type="button">
+              <i class="bi bi-arrow-counterclockwise"></i> Clear All Filters
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== WHY CHOOSE OUR DOCTORS ==================== -->
+    <section class="section-padding bg-canvas">
+      <div class="container">
+        <div class="section-heading center mx-auto text-center" data-animate>
+          <span class="eyebrow">Our Strength</span>
+          <h2 class="section-title">Why Choose Our Doctors?</h2>
+          <p class="section-subtitle">A team defined by experience, learning and genuine care.</p>
+        </div>
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-6" data-animate>
+            <div class="feature-item">
+              <span class="feature-icon"><i class="bi bi-person-badge"></i></span>
+              <div><h5>Experienced Medical Specialists</h5><p>Qualified experts with years of hands-on clinical practice.</p></div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon"><i class="bi bi-heart-fill"></i></span>
+              <div><h5>Patient-Centered Care</h5><p>Every treatment plan is built around the individual patient.</p></div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon"><i class="bi bi-lightbulb"></i></span>
+              <div><h5>Advanced Medical Knowledge</h5><p>Our doctors stay current with modern evidence-based practice.</p></div>
+            </div>
+          </div>
+          <div class="col-lg-6" data-animate data-delay="100">
+            <div class="feature-item">
+              <span class="feature-icon"><i class="bi bi-award"></i></span>
+              <div><h5>Continuous Medical Education</h5><p>Ongoing training keeps skills and knowledge up to date.</p></div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon"><i class="bi bi-emoji-smile"></i></span>
+              <div><h5>Compassionate Healthcare</h5><p>Kind, clear communication at every stage of care.</p></div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon"><i class="bi bi-people"></i></span>
+              <div><h5>Multidisciplinary Collaboration</h5><p>Specialists work together for the best possible outcome.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== APPOINTMENT CTA ==================== -->
+    <section class="section-padding-sm bg-canvas">
+      <div class="container">
+        <div class="cta-strip" data-animate>
+          <div>
+            <h3>Find the Right Doctor for Your Health.</h3>
+            <p>Choose your preferred specialist and schedule an appointment with our medical team.</p>
+          </div>
+          <a href="appointment.html" class="btn-light-medical"><i class="bi bi-calendar2-check"></i> Book an Appointment</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TESTIMONIALS ==================== -->
+    <section class="section-padding">
+      <div class="container">
+        <div class="section-heading center mx-auto text-center" data-animate>
+          <span class="eyebrow">Patient Feedback</span>
+          <h2 class="section-title">Testimonials</h2>
+          <p class="section-subtitle">Illustrative sample reviews — not verified patient endorsements.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4" data-animate>
+            <article class="testimonial-card h-100">
+              <span class="quote-mark">“</span>
+              <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+              <p class="testimonial-text">"Dr. Mitchell explained my condition clearly and made sure I understood every option. I felt genuinely cared for throughout."</p>
+              <div class="patient mb-2">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=85" alt="Olivia Bennett" loading="lazy" />
+                <div><strong>Olivia Bennett</strong><small>Sample patient review</small></div>
+              </div>
+              <div class="doctor-specialty" style="margin:0"><i class="bi bi-person-badge"></i> About Dr. Sarah Mitchell</div>
+            </article>
+          </div>
+          <div class="col-md-4" data-animate data-delay="80">
+            <article class="testimonial-card h-100">
+              <span class="quote-mark">“</span>
+              <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+              <p class="testimonial-text">"Our pediatrician was so patient with my son. The whole visit was calm, friendly and very reassuring for our family."</p>
+              <div class="patient mb-2">
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=85" alt="Daniel Harris" loading="lazy" />
+                <div><strong>Daniel Harris</strong><small>Sample patient review</small></div>
+              </div>
+              <div class="doctor-specialty" style="margin:0"><i class="bi bi-person-badge"></i> About Dr. Emily Carter</div>
+            </article>
+          </div>
+          <div class="col-md-4" data-animate data-delay="160">
+            <article class="testimonial-card h-100">
+              <span class="quote-mark">“</span>
+              <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+              <p class="testimonial-text">"A thorough assessment and a clear recovery plan. I appreciated how professional and approachable the team was."</p>
+              <div class="patient mb-2">
+                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=85" alt="Sophia Clark" loading="lazy" />
+                <div><strong>Sophia Clark</strong><small>Sample patient review</small></div>
+              </div>
+              <div class="doctor-specialty" style="margin:0"><i class="bi bi-person-badge"></i> About Dr. Michael Roberts</div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FAQ ==================== -->
+    <section class="section-padding bg-canvas">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-4" data-animate>
+            <span class="eyebrow">Helpful Answers</span>
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <p class="section-subtitle">Everything you need to know before choosing and meeting your doctor.</p>
+            <a href="contact.html" class="btn-outline-blue mt-3"><i class="bi bi-chat-dots"></i> Ask Us a Question</a>
+          </div>
+          <div class="col-lg-8" data-animate data-delay="100">
+            <div class="accordion faq-accordion" id="doctorsFaq">
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="docFaqHeading1">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#docFaq1" aria-expanded="false" aria-controls="docFaq1">How can I find the right doctor?</button>
+                </h2>
+                <div id="docFaq1" class="accordion-collapse collapse" aria-labelledby="docFaqHeading1" data-bs-parent="#doctorsFaq">
+                  <div class="accordion-body">Use the directory above to search by name, filter by specialty, experience and availability, or sort the list. Open a profile to learn more about each doctor before deciding.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="docFaqHeading2">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#docFaq2" aria-expanded="false" aria-controls="docFaq2">Can I choose my preferred doctor?</button>
+                </h2>
+                <div id="docFaq2" class="accordion-collapse collapse" aria-labelledby="docFaqHeading2" data-bs-parent="#doctorsFaq">
+                  <div class="accordion-body">Yes. Select your preferred specialist on the appointment form, or let our care coordinators match you with the most suitable doctor for your needs.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="docFaqHeading3">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#docFaq3" aria-expanded="false" aria-controls="docFaq3">How do I schedule an appointment?</button>
+                </h2>
+                <div id="docFaq3" class="accordion-collapse collapse" aria-labelledby="docFaqHeading3" data-bs-parent="#doctorsFaq">
+                  <div class="accordion-body">Click Book Appointment on any doctor card, complete the short request form and our team will confirm your date and time within one business day.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="docFaqHeading4">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#docFaq4" aria-expanded="false" aria-controls="docFaq4">Can I change my appointment?</button>
+                </h2>
+                <div id="docFaq4" class="accordion-collapse collapse" aria-labelledby="docFaqHeading4" data-bs-parent="#doctorsFaq">
+                  <div class="accordion-body">Of course. Call us at +1 (555) 234-7890 or send a message through the contact page and we will help you reschedule.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="docFaqHeading5">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#docFaq5" aria-expanded="false" aria-controls="docFaq5">How can I view a doctor's availability?</button>
+                </h2>
+                <div id="docFaq5" class="accordion-collapse collapse" aria-labelledby="docFaqHeading5" data-bs-parent="#doctorsFaq">
+                  <div class="accordion-body">Each card shows a sample availability status and each profile lists example working hours. These are demonstration details until the directory is connected to a real scheduling system.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html"><span class="brand-mark"><i class="bi bi-heart-pulse-fill"></i></span><span>MediCare <small>Hospital</small></span></a>
+          <p>Dedicated to delivering exceptional healthcare with compassion, innovation and excellence. Your health is our greatest commitment.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="bi bi-chevron-right"></i> Home</a></li>
+            <li><a href="about.html"><i class="bi bi-chevron-right"></i> About Us</a></li>
+            <li><a href="doctors.html"><i class="bi bi-chevron-right"></i> Our Doctors</a></li>
+            <li><a href="departments.html"><i class="bi bi-chevron-right"></i> Departments</a></li>
+            <li><a href="contact.html"><i class="bi bi-chevron-right"></i> Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Medical Services</h5>
+          <ul class="footer-links">
+            <li><a href="services.html"><i class="bi bi-chevron-right"></i> Cardiology</a></li>
+            <li><a href="services.html"><i class="bi bi-chevron-right"></i> Neurology</a></li>
+            <li><a href="services.html"><i class="bi bi-chevron-right"></i> Pediatrics</a></li>
+            <li><a href="services.html"><i class="bi bi-chevron-right"></i> Dentistry</a></li>
+            <li><a href="services.html"><i class="bi bi-chevron-right"></i> Orthopedics</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Contact Information</h5>
+          <ul class="footer-contact">
+            <li><i class="bi bi-geo-alt-fill"></i><span>245 Wellness Avenue,<br />Medical District, City Center</span></li>
+            <li><i class="bi bi-telephone-fill"></i><span>+1 (555) 234-7890</span></li>
+            <li><i class="bi bi-envelope-fill"></i><span>care@medicarehospital.com</span></li>
+            <li><i class="bi bi-clock-fill"></i><span><strong>Working Hours</strong><br />Mon – Sat: 8:00 AM – 8:00 PM<br />Emergency: 24 / 7</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span data-year>2026</span> MediCare Hospital. All rights reserved.</p>
+        <p><a href="#">Privacy Policy</a> &nbsp;·&nbsp; <a href="#">Terms of Service</a> &nbsp;·&nbsp; <a href="#">Accessibility</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/navigation.js"></script>
+  <script src="../assets/js/doctors.js"></script>
+</body>
+</html>

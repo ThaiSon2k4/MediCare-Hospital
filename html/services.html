@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Explore MediCare Hospital's medical services — cardiology, neurology, pediatrics, dentistry, orthopedics, diagnostics and more. Find the right care for you." />
+  <title>Our Medical Services | MediCare Hospital</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link href="../assets/css/custom-bootstrap.css" rel="stylesheet" />
+  <link href="../assets/css/style.css" rel="stylesheet" />
+  <link href="../assets/css/responsive.css" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+        <a class="brand" href="index.html" aria-label="MediCare Hospital home">
+          <span class="brand-mark"><i class="bi bi-heart-pulse-fill"></i></span>
+          <span>MediCare <small>Hospital</small></span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav main-nav ms-auto align-lg-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+            <li class="nav-item"><a class="nav-link active" href="services.html">Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="doctors.html">Doctors</a></li>
+            <li class="nav-item"><a class="nav-link" href="departments.html">Departments</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+          <a href="appointment.html" class="btn-medical header-cta"><i class="bi bi-calendar2-check"></i> Book Appointment</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== HERO BANNER ==================== -->
+    <section class="page-hero has-image services-hero">
+      <div class="container">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb mb-3">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Services</li>
+          </ol>
+        </nav>
+        <h1>Our Medical Services</h1>
+        <p>Comprehensive Healthcare Solutions for Every Stage of Life.</p>
+      </div>
+    </section>
+
+    <!-- ==================== SERVICES INTRODUCTION ==================== -->
+    <section class="section-padding">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <div class="intro-media" data-animate>
+              <div class="intro-img-wrap">
+                <img src="https://images.unsplash.com/photo-1581056771107-24ca5f033842?auto=format&fit=crop&w=1200&q=85"
+                     alt="Doctor discussing care with a patient" loading="lazy" />
+              </div>
+              <div class="intro-experience">
+                <span class="icon"><i class="bi bi-heart-pulse"></i></span>
+                <div><strong data-count="12" data-suffix="+">0</strong><small>Specialised Services</small></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div data-animate data-delay="100">
+              <span class="eyebrow">Care Across Every Specialty</span>
+              <h2 class="section-title">Comprehensive Healthcare <span class="text-accent">for You</span></h2>
+              <p class="text-secondary">
+                At MediCare Hospital, we provide a wide range of medical services delivered by
+                experienced healthcare professionals using modern medical technology.
+              </p>
+              <p class="text-secondary">
+                From routine check-ups and preventive screening to specialist treatment and
+                emergency care, our teams work together to give you the right care at the right
+                time — all in one place.
+              </p>
+              <a href="#service-categories" class="btn-medical mt-2">
+                Learn More <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SERVICE CATEGORIES + SEARCH ==================== -->
+    <section class="section-padding bg-canvas" id="service-categories">
+      <div class="container">
+        <div class="section-heading center mx-auto text-center" data-animate>
+          <span class="eyebrow">Explore What We Offer</span>
+          <h2 class="section-title">Medical Services Categories</h2>
+          <p class="section-subtitle">Search by name or browse by category to find the care you need.</p>
+        </div>
+
+        <div class="service-toolbar" data-animate>
+          <div class="service-search">
+            <i class="bi bi-search"></i>
+            <input type="search" class="form-control" id="serviceSearch" placeholder="Search services by name..."
+                   aria-label="Search services by name" autocomplete="off" />
+          </div>
+          <div class="filter-buttons" role="group" aria-label="Filter services by category">
+            <button class="filter-btn active" type="button" data-category="all">All Services</button>
+            <button class="filter-btn" type="button" data-category="specialized">Specialized Care</button>
+            <button class="filter-btn" type="button" data-category="primary">Primary Care</button>
+            <button class="filter-btn" type="button" data-category="dental">Dental Care</button>
+            <button class="filter-btn" type="button" data-category="womens">Women's Health</button>
+            <button class="filter-btn" type="button" data-category="emergency">Emergency Care</button>
+            <button class="filter-btn" type="button" data-category="diagnostics">Diagnostics</button>
+            <button class="filter-btn js-clear-filters" type="button"><i class="bi bi-arrow-counterclockwise"></i> Clear Filters</button>
+          </div>
+        </div>
+
+        <p class="results-count" id="resultsCount" aria-live="polite">Showing 12 of 12 services</p>
+
+        <div class="row g-4" id="servicesGrid">
+          <!-- 1. Cardiology -->
+          <div class="col-sm-6 col-lg-4 service-card-item" data-name="Cardiology" data-category="specialized" data-animate>
+            <article class="service-showcase-card h-100">
+              <div class="service-showcase-img">
+                <img src="https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=800&q=85" alt="Cardiology care" loading="lazy" />
+              </div>
+              <span class="service-showcase-icon"><i class="bi bi-heart-pulse"></i></span>
+              <div class="service-showcase-body">
+                <h5>Cardiology</h5>
+                <p>Comprehensive diagnosis and treatment of heart and cardiovascular conditions.</p>
+                <a href="contact.html" class="service-link" aria-label="Learn more about Cardiology">Learn More <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </article>
+          </div>
+
+          <!-- 2. Neurology -->
+          <div class="col-sm-6 col-lg-4 service-card-item" data-name="Neurology" data-category="specialized" data-animate data-delay="60">
+            <article class="service-showcase-card h-100">
+              <div class="service-showcase-img">
+                <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=800&q=85" alt="Neurology care" loading="lazy" />
+              </div>
+              <span class="service-showcase-icon"><i class="bi bi-diagram-3"></i></span>
+              <div class="service-showcase-body">
+                <h5>Neurology</h5>
+                <p>Specialized care for neurological disorders and nervous system conditions.</p>
+                <a href="contact.html" class="service-link" aria-label="Learn more about Neurology">Learn More <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </article>
+          </div>
+
+          <!-- 3. Pediatrics -->
+          <div class="col-sm-6 col-lg-4 service-card-item" data-name="Pediatrics" data-category="primary" data-animate data-delay="120">
+            <article class="service-showcase-card h-100">
+              <div class="service-showcase-img">
+                <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=800&q=85" alt="Pediatric care" loading="lazy" />
+              </div>
+              <span class="service-showcase-icon"><i class="bi bi-people"></i></span>
+              <div class="service-showcase-body">
+                <h5>Pediatrics</h5>
+                <p>Healthcare services dedicated to infants, children and adolescents.</p>
+                <a href="contact.html" class="service-link" aria-label="Learn more about Pediatrics">Learn More <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </article>
+          </div>
+
+          <!-- 4. Dentistry -->
+          <div class="col-sm-6 col-lg-4 service-card-item" data-name="Dentistry" data-category="dental" data-animate>
+            <article class="service-showcase-card h-100">
+              <div class="service-showcase-img">
+                <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=800&q=85" alt="Dental care" loading="lazy" />
+              </div>
+              <span class="service-showcase-icon"><i class="bi bi-emoji-smile"></i></span>
+              <div class="service-showcase-body">
+                <h5>Dentistry</h5>
+                <p>Comprehensive dental care, oral examinations and preventive treatments.</p>
+                <a href="contact.html" class="service-link" aria-label="Learn more about Dentistry">Learn More <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </article>
+          </div>
+
+          <!-- 5. Orthopedics -->
+          <div class="col-sm-6 col-lg-4 service-card-item" data-name="Orthopedics" data-category="specialized" data-animate data-delay="60">
+            <article class="service-showcase-card h-100">
+              <div class="service-showcase-img">
+                <img src="https://images.unsplash.com/photo-1599045118108-bf9954418b76?auto=format&fit=crop&w=800&q=85" alt="Orthopedic care" loading="lazy" />
+              </div>
+              <span class="service-showcase-icon"><i class="bi bi-person-standing"></i></span>
+              <div class="service-showcase-body">
+                <h5>Orthopedics</h5>
+                <p>Diagnosis and treatment of bone, joint and musculoskeletal conditions.</p>
+                <a href="contact.html" class="service-link" aria-label="Learn more about Orthopedics">Learn More <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </article>
+          </div>
+
+          <!-- 6. General Medicine -->
+          <div class="col-sm-6 col-lg-4 service-card-item" data-name="General Medicine" data-category="primary" data-animate data-delay="120">
+            <article class="service-showcase-card h-100">
+              <div class="service-showcase-img">
+                <img src="https://images.unsplash.com/photo-1612277795421-9bc7706a4a34?auto=format&fit=crop&w=800&q=85" alt="General medical care" loading="lazy" />
+              </div>
+              <span class="service-showcase-icon"><i class="bi bi-capsule"></i></span>
+              <div class="service-showcase-body">
+                <h5>General Medicine</h5>
+                <p>Routine examinations, health assessments and primary healthcare.</p>
+                <a href="contact.html" class="service-link" aria-label="Learn more about General Medicine">Learn More <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </article>
+          </div>
+
+          <!-- 7. Dermatology -->
+          <div class="col-sm-6 col-lg-4 service-card-item" data-name="Dermatology" data-category="specialized" data-animate>
+            <article class="service-showcase-card h-100">
+              <div class="service-showcase-img">
+                <img src="https://images.unsplash.com/photo-1512678080530-7760d81faba6?auto=format&fit=crop&w=800&q=85" alt="Dermatology consultation room" loading="lazy" />
+              </div>
+              <span class="service-showcase-icon"><i class="bi bi-droplet"></i></span>
+              <div class="service-showcase-body">
+                <h5>Dermatology</h5>
+                <p>Diagnosis and treatment of skin, hair and nail conditions.</p>
+                <a href="contact.html" class="service-link" aria-label="Learn more about Dermatology">Learn More <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </article>
+          </div>
+
+          <!-- 8. Ophthalmology -->
+          <div class="col-sm-6 col-lg-4 service-card-item" data-name="Ophthalmology" data-category="specialized" data-animate data-delay="60">
+            <article class="service-showcase-card h-100">
+              <div class="service-showcase-img">
+                <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=85" alt="Ophthalmology consultation" loading="lazy" />
+              </div>
+              <span class="service-showcase-icon"><i class="bi bi-eyeglasses"></i></span>
+              <div class="service-showcase-body">
+                <h5>Ophthalmology</h5>
+                <p>Eye examinations, vision care and treatment of eye conditions.</p>
+                <a href="contact.html" class="service-link" aria-label="Learn more about Ophthalmology">Learn More <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </article>
+          </div>
+
+          <!-- 9. Obstetrics & Gynecology -->
+          <div class="col-sm-6 col-lg-4 service-card-item" data-name="Obstetrics & Gynecology" data-category="womens" data-animate data-delay="120">
+            <article class="service-showcase-card h-100">
+              <div class="service-showcase-img">
+                <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=800&q=85" alt="Women's healthcare" loading="lazy" />
+              </div>
+              <span class="service-showcase-icon"><i class="bi bi-gender-female"></i></span>
+              <div class="service-showcase-body">
+                <h5>Obstetrics &amp; Gynecology</h5>
+                <p>Women's healthcare, pregnancy care and reproductive health services.</p>
+                <a href="contact.html" class="service-link" aria-label="Learn more about Obstetrics and Gynecology">Learn More <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </article>
+          </div>
+
+          <!-- 10. Emergency Care -->
+          <div class="col-sm-6 col-lg-4 service-card-item" data-name="Emergency Care" data-category="emergency" data-animate>
+            <article class="service-showcase-card h-100">
+              <div class="service-showcase-img">
+                <img src="https://images.pexels.com/photos/263402/pexels-photo-263402.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Emergency department" loading="lazy" />
+              </div>
+              <span class="service-showcase-icon"><i class="bi bi-exclamation-octagon"></i></span>
+              <div class="service-showcase-body">
+                <h5>Emergency Care</h5>
+                <p>Emergency medical assessment and urgent treatment services.</p>
+                <a href="contact.html" class="service-link" aria-label="Learn more about Emergency Care">Learn More <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </article>
+          </div>
+
+          <!-- 11. Radiology & Imaging -->
+          <div class="col-sm-6 col-lg-4 service-card-item" data-name="Radiology & Imaging" data-category="diagnostics" data-animate data-delay="60">
+            <article class="service-showcase-card h-100">
+              <div class="service-showcase-img">
+                <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=800&q=85" alt="Medical imaging" loading="lazy" />
+              </div>
+              <span class="service-showcase-icon"><i class="bi bi-camera"></i></span>
+              <div class="service-showcase-body">
+                <h5>Radiology &amp; Imaging</h5>
+                <p>Medical imaging services including X-ray, ultrasound and other diagnostic imaging.</p>
+                <a href="contact.html" class="service-link" aria-label="Learn more about Radiology and Imaging">Learn More <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </article>
+          </div>
+
+          <!-- 12. Laboratory Services -->
+          <div class="col-sm-6 col-lg-4 service-card-item" data-name="Laboratory Services" data-category="diagnostics" data-animate data-delay="120">
+            <article class="service-showcase-card h-100">
+              <div class="service-showcase-img">
+                <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=800&q=85" alt="Medical laboratory" loading="lazy" />
+              </div>
+              <span class="service-showcase-icon"><i class="bi bi-clipboard-data"></i></span>
+              <div class="service-showcase-body">
+                <h5>Laboratory Services</h5>
+                <p>Medical laboratory testing and diagnostic support.</p>
+                <a href="contact.html" class="service-link" aria-label="Learn more about Laboratory Services">Learn More <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="no-results" id="noResults">
+          <i class="bi bi-search"></i>
+          <h5>No services found</h5>
+          <p>We couldn't find a service matching your search. Try another keyword or choose a different category.</p>
+          <button class="btn-medical js-clear-filters" type="button"><i class="bi bi-arrow-counterclockwise"></i> Clear Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== WHY CHOOSE OUR SERVICES ==================== -->
+    <section class="section-padding">
+      <div class="container">
+        <div class="section-heading center mx-auto text-center" data-animate>
+          <span class="eyebrow">The MediCare Standard</span>
+          <h2 class="section-title">Why Choose Our Services?</h2>
+          <p class="section-subtitle">Care that is experienced, modern and built around you.</p>
+        </div>
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-6" data-animate>
+            <div class="feature-item">
+              <span class="feature-icon"><i class="bi bi-person-badge"></i></span>
+              <div><h5>Experienced Medical Specialists</h5><p>Qualified experts with years of hands-on clinical experience.</p></div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon"><i class="bi bi-cpu"></i></span>
+              <div><h5>Modern Medical Equipment</h5><p>Advanced tools that support accurate diagnosis and effective treatment.</p></div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon"><i class="bi bi-grid-1x2"></i></span>
+              <div><h5>Comprehensive Healthcare Solutions</h5><p>Specialties, diagnostics and follow-up care all under one roof.</p></div>
+            </div>
+          </div>
+          <div class="col-lg-6" data-animate data-delay="100">
+            <div class="feature-item">
+              <span class="feature-icon"><i class="bi bi-heart-fill"></i></span>
+              <div><h5>Patient-Centered Treatment</h5><p>Plans shaped around your needs, preferences and long-term wellbeing.</p></div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon"><i class="bi bi-shield-check"></i></span>
+              <div><h5>Safe and Comfortable Environment</h5><p>Clean, welcoming facilities with safety built into every step of care.</p></div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon"><i class="bi bi-calendar2-check"></i></span>
+              <div><h5>Convenient Appointment Booking</h5><p>Book online or by phone and choose a time that works for you.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== OUR HEALTHCARE PROCESS ==================== -->
+    <section class="section-padding bg-canvas">
+      <div class="container">
+        <div class="section-heading center mx-auto text-center" data-animate>
+          <span class="eyebrow">How We Care</span>
+          <h2 class="section-title">Our Healthcare Process</h2>
+          <p class="section-subtitle">Four simple steps from your first contact to a personalised treatment plan.</p>
+        </div>
+        <div class="process-grid" data-animate>
+          <div class="process-step">
+            <span class="process-icon"><i class="bi bi-calendar2-check"></i><span class="process-step-number">1</span></span>
+            <div class="process-text"><h5>Book an Appointment</h5><p>Choose your service and a convenient time online or by phone.</p></div>
+          </div>
+          <div class="process-step">
+            <span class="process-icon"><i class="bi bi-person-badge"></i><span class="process-step-number">2</span></span>
+            <div class="process-text"><h5>Meet Your Doctor</h5><p>Discuss your symptoms and health history with a specialist.</p></div>
+          </div>
+          <div class="process-step">
+            <span class="process-icon"><i class="bi bi-diagram-3"></i><span class="process-step-number">3</span></span>
+            <div class="process-text"><h5>Get Medical Diagnosis</h5><p>Benefit from modern diagnostics and a clear explanation of results.</p></div>
+          </div>
+          <div class="process-step">
+            <span class="process-icon"><i class="bi bi-file-earmark-medical"></i><span class="process-step-number">4</span></span>
+            <div class="process-text"><h5>Receive Personalized Treatment</h5><p>Follow a care plan designed around your specific needs.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== MEDICAL FACILITIES ==================== -->
+    <section class="section-padding">
+      <div class="container">
+        <div class="section-heading center mx-auto text-center" data-animate>
+          <span class="eyebrow">Our Environment</span>
+          <h2 class="section-title">Medical Facilities</h2>
+          <p class="section-subtitle">Purpose-built spaces and equipment that support quality care.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-sm-6 col-lg-3" data-animate>
+            <article class="facility-card h-100">
+              <img src="https://images.unsplash.com/photo-1512678080530-7760d81faba6?auto=format&fit=crop&w=800&q=85" alt="Modern examination room" loading="lazy" />
+              <div class="facility-caption"><h5>Modern Examination Rooms</h5><p>Private, well-equipped rooms for comfortable consultations.</p></div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-3" data-animate data-delay="70">
+            <article class="facility-card h-100">
+              <img src="https://images.unsplash.com/photo-1599045118108-bf9954418b76?auto=format&fit=crop&w=800&q=85" alt="Advanced diagnostic equipment" loading="lazy" />
+              <div class="facility-caption"><h5>Advanced Diagnostic Equipment</h5><p>Modern imaging and monitoring technology for precise results.</p></div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-3" data-animate data-delay="140">
+            <article class="facility-card h-100">
+              <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=800&q=85" alt="Medical laboratory" loading="lazy" />
+              <div class="facility-caption"><h5>Medical Laboratories</h5><p>On-site testing that keeps diagnosis and treatment moving.</p></div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-3" data-animate data-delay="210">
+            <article class="facility-card h-100">
+              <img src="https://images.pexels.com/photos/263402/pexels-photo-263402.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Emergency care facilities" loading="lazy" />
+              <div class="facility-caption"><h5>Emergency Care Facilities</h5><p>Ready around the clock for urgent assessment and treatment.</p></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FAQ ==================== -->
+    <section class="section-padding bg-canvas">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-4" data-animate>
+            <span class="eyebrow">Good to Know</span>
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <p class="section-subtitle">Answers to the questions our patients ask most often.</p>
+            <a href="contact.html" class="btn-outline-blue mt-3"><i class="bi bi-chat-dots"></i> Ask Us a Question</a>
+          </div>
+          <div class="col-lg-8" data-animate data-delay="100">
+            <div class="accordion faq-accordion" id="servicesFaq">
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="faqHeading1">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse1" aria-expanded="false" aria-controls="faqCollapse1">How can I book a medical appointment?</button>
+                </h2>
+                <div id="faqCollapse1" class="accordion-collapse collapse" aria-labelledby="faqHeading1" data-bs-parent="#servicesFaq">
+                  <div class="accordion-body">You can book online through our Book Appointment page or call us at +1 (555) 234-7890 during opening hours. Our care coordinators will confirm your preferred date and time.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="faqHeading2">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse2" aria-expanded="false" aria-controls="faqCollapse2">Do I need an appointment before visiting?</button>
+                </h2>
+                <div id="faqCollapse2" class="accordion-collapse collapse" aria-labelledby="faqHeading2" data-bs-parent="#servicesFaq">
+                  <div class="accordion-body">For consultations and planned services, we recommend booking in advance so the right specialist is available. Emergency Care is available 24/7 without an appointment.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="faqHeading3">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse3" aria-expanded="false" aria-controls="faqCollapse3">What medical services does MediCare Hospital provide?</button>
+                </h2>
+                <div id="faqCollapse3" class="accordion-collapse collapse" aria-labelledby="faqHeading3" data-bs-parent="#servicesFaq">
+                  <div class="accordion-body">We offer 12 services including Cardiology, Neurology, Pediatrics, Dentistry, Orthopedics, General Medicine, Dermatology, Ophthalmology, Obstetrics &amp; Gynecology, Emergency Care, Radiology &amp; Imaging and Laboratory Services.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="faqHeading4">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse4" aria-expanded="false" aria-controls="faqCollapse4">Can I choose my preferred doctor?</button>
+                </h2>
+                <div id="faqCollapse4" class="accordion-collapse collapse" aria-labelledby="faqHeading4" data-bs-parent="#servicesFaq">
+                  <div class="accordion-body">Yes. You can select a preferred doctor on the appointment form, or leave the choice to our care coordinators, who will match you with the most suitable specialist.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="faqHeading5">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse5" aria-expanded="false" aria-controls="faqCollapse5">What should I bring to my medical appointment?</button>
+                </h2>
+                <div id="faqCollapse5" class="accordion-collapse collapse" aria-labelledby="faqHeading5" data-bs-parent="#servicesFaq">
+                  <div class="accordion-body">Please bring a valid photo ID, your insurance details if applicable, a list of current medications and any previous medical records or test results relevant to your visit.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CALL TO ACTION ==================== -->
+    <section class="section-padding-sm bg-canvas">
+      <div class="container">
+        <div class="cta-strip" data-animate>
+          <div>
+            <h3>Take the First Step Toward Better Health.</h3>
+            <p>Our dedicated healthcare team is ready to provide the care you deserve.</p>
+          </div>
+          <div class="cta-actions">
+            <a href="appointment.html" class="btn-light-medical"><i class="bi bi-calendar2-check"></i> Book an Appointment</a>
+            <a href="contact.html" class="btn-medical-outline"><i class="bi bi-chat-dots"></i> Contact Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html"><span class="brand-mark"><i class="bi bi-heart-pulse-fill"></i></span><span>MediCare <small>Hospital</small></span></a>
+          <p>Dedicated to delivering exceptional healthcare with compassion, innovation and excellence. Your health is our greatest commitment.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="bi bi-chevron-right"></i> Home</a></li>
+            <li><a href="about.html"><i class="bi bi-chevron-right"></i> About Us</a></li>
+            <li><a href="doctors.html"><i class="bi bi-chevron-right"></i> Our Doctors</a></li>
+            <li><a href="departments.html"><i class="bi bi-chevron-right"></i> Departments</a></li>
+            <li><a href="contact.html"><i class="bi bi-chevron-right"></i> Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Medical Services</h5>
+          <ul class="footer-links">
+            <li><a href="services.html"><i class="bi bi-chevron-right"></i> Cardiology</a></li>
+            <li><a href="services.html"><i class="bi bi-chevron-right"></i> Neurology</a></li>
+            <li><a href="services.html"><i class="bi bi-chevron-right"></i> Pediatrics</a></li>
+            <li><a href="services.html"><i class="bi bi-chevron-right"></i> Dentistry</a></li>
+            <li><a href="services.html"><i class="bi bi-chevron-right"></i> Orthopedics</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Contact Information</h5>
+          <ul class="footer-contact">
+            <li><i class="bi bi-geo-alt-fill"></i><span>245 Wellness Avenue,<br />Medical District, City Center</span></li>
+            <li><i class="bi bi-telephone-fill"></i><span>+1 (555) 234-7890</span></li>
+            <li><i class="bi bi-envelope-fill"></i><span>care@medicarehospital.com</span></li>
+            <li><i class="bi bi-clock-fill"></i><span><strong>Working Hours</strong><br />Mon – Sat: 8:00 AM – 8:00 PM<br />Emergency: 24 / 7</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span data-year>2026</span> MediCare Hospital. All rights reserved.</p>
+        <p><a href="#">Privacy Policy</a> &nbsp;·&nbsp; <a href="#">Terms of Service</a> &nbsp;·&nbsp; <a href="#">Accessibility</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/navigation.js"></script>
+  <script src="../assets/js/validation.js"></script>
+  <script src="../assets/js/services.js"></script>
+</body>
+</html>

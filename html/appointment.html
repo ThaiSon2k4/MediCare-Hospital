@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Book an appointment with a MediCare Hospital specialist through our clear, step-by-step online booking request form." />
+  <title>Book an Appointment | MediCare Hospital</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link href="../assets/css/custom-bootstrap.css" rel="stylesheet" />
+  <link href="../assets/css/style.css" rel="stylesheet" />
+  <link href="../assets/css/responsive.css" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+        <a class="brand" href="index.html" aria-label="MediCare Hospital home">
+          <span class="brand-mark"><i class="bi bi-heart-pulse-fill"></i></span>
+          <span>MediCare <small>Hospital</small></span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav main-nav ms-auto align-lg-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+            <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="doctors.html">Doctors</a></li>
+            <li class="nav-item"><a class="nav-link" href="departments.html">Departments</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+          <a href="appointment.html" class="btn-medical header-cta active" aria-current="page"><i class="bi bi-calendar2-check"></i> Book Appointment</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== HERO BANNER ==================== -->
+    <section class="page-hero has-image appointment-hero">
+      <div class="container">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb mb-3">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Appointment</li>
+          </ol>
+        </nav>
+        <h1>Book Your Appointment</h1>
+        <p>Schedule Your Visit with Our Experienced Medical Specialists.</p>
+      </div>
+    </section>
+
+    <!-- ==================== INTRODUCTION ==================== -->
+    <section class="section-padding">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <div class="intro-media" data-animate>
+              <div class="intro-img-wrap">
+                <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=1200&q=85"
+                     alt="Doctor consulting with a patient" loading="lazy" />
+              </div>
+              <div class="intro-experience">
+                <span class="icon"><i class="bi bi-clock-history"></i></span>
+                <div><strong>24/7</strong><small>Emergency Support</small></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div data-animate data-delay="100">
+              <span class="eyebrow">Simple, Guided Booking</span>
+              <h2 class="section-title">Your Health Journey <span class="text-accent">Starts Here</span></h2>
+              <p class="text-secondary">
+                Book an appointment with our experienced medical professionals quickly and
+                conveniently. Choose your preferred department, doctor and appointment time.
+              </p>
+              <div class="row g-3 mt-4">
+                <div class="col-sm-6">
+                  <div class="info-box h-100">
+                    <span class="icon"><i class="bi bi-exclamation-octagon"></i></span>
+                    <h5>24/7 Emergency Information</h5>
+                    <p>For urgent care, call our emergency line at any time — no appointment needed.</p>
+                  </div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="info-box h-100">
+                    <span class="icon"><i class="bi bi-headset"></i></span>
+                    <h5>Patient Support</h5>
+                    <p>Our care coordinators can help you choose the right department and doctor.</p>
+                  </div>
+                </div>
+              </div>
+              <span class="demo-note mt-4"><i class="bi bi-info-circle"></i> This booking interface is a demonstration — no real appointment is stored.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== BOOKING WIZARD ==================== -->
+    <section class="section-padding bg-canvas" id="booking">
+      <div class="container">
+        <div class="section-heading center mx-auto text-center" data-animate>
+          <span class="eyebrow">Six Simple Steps</span>
+          <h2 class="section-title">Online Appointment Request</h2>
+          <p class="section-subtitle">Follow the steps below to tell us how we can help you.</p>
+        </div>
+
+        <div class="booking-shell" id="bookingShell" data-animate>
+          <!-- Progress -->
+          <div class="booking-progress" role="list" aria-label="Booking progress">
+            <div class="progress-step active" data-progress="1" role="listitem"><span class="progress-circle">1</span><span class="progress-label">Department</span></div>
+            <div class="progress-step" data-progress="2" role="listitem"><span class="progress-circle">2</span><span class="progress-label">Doctor</span></div>
+            <div class="progress-step" data-progress="3" role="listitem"><span class="progress-circle">3</span><span class="progress-label">Date</span></div>
+            <div class="progress-step" data-progress="4" role="listitem"><span class="progress-circle">4</span><span class="progress-label">Time</span></div>
+            <div class="progress-step" data-progress="5" role="listitem"><span class="progress-circle">5</span><span class="progress-label">Your Details</span></div>
+            <div class="progress-step" data-progress="6" role="listitem"><span class="progress-circle">6</span><span class="progress-label">Confirm</span></div>
+          </div>
+
+          <form id="bookingForm" class="booking-body" novalidate>
+            <!-- STEP 1 -->
+            <div class="booking-step active" data-step="1">
+              <h4>Step 1 — Select Department</h4>
+              <p class="booking-step-lead">Choose the medical area that best matches your needs.</p>
+              <div style="max-width:520px">
+                <label for="department" class="form-label">Medical Department <span class="text-danger">*</span></label>
+                <select class="form-select" id="department">
+                  <option value="">Choose a department</option>
+                </select>
+                <div class="form-error" data-error-for="department"></div>
+              </div>
+              <div class="booking-actions">
+                <span></span>
+                <button type="button" class="btn-medical" data-next>Next: Choose Doctor <i class="bi bi-arrow-right"></i></button>
+              </div>
+            </div>
+
+            <!-- STEP 2 -->
+            <div class="booking-step" data-step="2">
+              <h4>Step 2 — Select Doctor</h4>
+              <p class="booking-step-lead">Doctors shown belong to the department you selected. Sample profiles only.</p>
+              <div class="doctor-options" id="doctorOptions"></div>
+              <div class="form-error" data-error-for="doctor"></div>
+              <div class="booking-actions">
+                <button type="button" class="btn-outline-blue" data-prev><i class="bi bi-arrow-left"></i> Back</button>
+                <button type="button" class="btn-medical" data-next>Next: Choose Date <i class="bi bi-arrow-right"></i></button>
+              </div>
+            </div>
+
+            <!-- STEP 3 -->
+            <div class="booking-step" data-step="3">
+              <h4>Step 3 — Select Appointment Date</h4>
+              <p class="booking-step-lead">Choose a date within the next 60 days. Closed and example fully-booked dates are unavailable.</p>
+              <div class="date-picker">
+                <div class="date-picker-header">
+                  <button type="button" id="prevMonth" aria-label="Previous month"><i class="bi bi-chevron-left"></i></button>
+                  <strong id="calendarMonth">Month Year</strong>
+                  <button type="button" id="nextMonth" aria-label="Next month"><i class="bi bi-chevron-right"></i></button>
+                </div>
+                <div class="date-grid" id="dateGrid"></div>
+                <div class="selected-date-display" id="selectedDateDisplay">No date selected yet</div>
+                <div class="date-legend">
+                  <span><i style="background:var(--primary)"></i> Selected</span>
+                  <span><i style="background:#eef1f5"></i> Unavailable (demonstration)</span>
+                </div>
+              </div>
+              <div class="form-error" data-error-for="date"></div>
+              <div class="booking-actions">
+                <button type="button" class="btn-outline-blue" data-prev><i class="bi bi-arrow-left"></i> Back</button>
+                <button type="button" class="btn-medical" data-next>Next: Choose Time <i class="bi bi-arrow-right"></i></button>
+              </div>
+            </div>
+
+            <!-- STEP 4 -->
+            <div class="booking-step" data-step="4">
+              <h4>Step 4 — Select Appointment Time</h4>
+              <p class="booking-step-lead">Pick a time that suits you. Struck-through slots are example unavailable times.</p>
+              <div class="time-grid" id="timeSlots"></div>
+              <div class="selected-date-display" id="selectedTimeDisplay">No time selected yet</div>
+              <div class="form-error" data-error-for="time"></div>
+              <span class="demo-note mt-3"><i class="bi bi-info-circle"></i> Time availability is illustrative demonstration data.</span>
+              <div class="booking-actions">
+                <button type="button" class="btn-outline-blue" data-prev><i class="bi bi-arrow-left"></i> Back</button>
+                <button type="button" class="btn-medical" data-next>Next: Your Details <i class="bi bi-arrow-right"></i></button>
+              </div>
+            </div>
+
+            <!-- STEP 5 -->
+            <div class="booking-step" data-step="5">
+              <h4>Step 5 — Patient Information</h4>
+              <p class="booking-step-lead">Please provide your details so our team can contact you about your request.</p>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="fullName" class="form-label">Full Name <span class="text-danger">*</span></label>
+                  <input type="text" class="form-control" id="fullName" placeholder="Your full name" autocomplete="name" />
+                  <div class="form-error" data-error-for="fullName"></div>
+                </div>
+                <div class="col-md-6">
+                  <label for="dob" class="form-label">Date of Birth <span class="text-danger">*</span></label>
+                  <input type="date" class="form-control" id="dob" />
+                  <div class="form-error" data-error-for="dob"></div>
+                </div>
+                <div class="col-md-6">
+                  <label for="gender" class="form-label">Gender <span class="text-danger">*</span></label>
+                  <select class="form-select" id="gender">
+                    <option value="">Select gender</option>
+                    <option value="female">Female</option>
+                    <option value="male">Male</option>
+                    <option value="other">Other / Prefer not to say</option>
+                  </select>
+                  <div class="form-error" data-error-for="gender"></div>
+                </div>
+                <div class="col-md-6">
+                  <label for="phone" class="form-label">Phone Number <span class="text-danger">*</span></label>
+                  <input type="tel" class="form-control" id="phone" placeholder="+1 555 000 1234" autocomplete="tel" />
+                  <div class="form-error" data-error-for="phone"></div>
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label">Email Address <span class="text-danger">*</span></label>
+                  <input type="email" class="form-control" id="email" placeholder="you@example.com" autocomplete="email" />
+                  <div class="form-error" data-error-for="email"></div>
+                </div>
+                <div class="col-md-6">
+                  <label for="address" class="form-label">Address <span class="text-danger">*</span></label>
+                  <input type="text" class="form-control" id="address" placeholder="Street, city and postal code" autocomplete="street-address" />
+                  <div class="form-error" data-error-for="address"></div>
+                </div>
+                <div class="col-12">
+                  <label for="reason" class="form-label">Reason for Visit <span class="text-danger">*</span></label>
+                  <textarea class="form-control" id="reason" rows="3" placeholder="Briefly describe the reason for your visit..."></textarea>
+                  <div class="form-error" data-error-for="reason"></div>
+                </div>
+                <div class="col-12">
+                  <label for="notes" class="form-label">Additional Notes <span class="text-muted">(optional)</span></label>
+                  <textarea class="form-control" id="notes" rows="2" placeholder="Anything else we should know?"></textarea>
+                </div>
+              </div>
+              <div class="booking-actions">
+                <button type="button" class="btn-outline-blue" data-prev><i class="bi bi-arrow-left"></i> Back</button>
+                <button type="button" class="btn-medical" data-next>Review Appointment <i class="bi bi-arrow-right"></i></button>
+              </div>
+            </div>
+
+            <!-- STEP 6 -->
+            <div class="booking-step" data-step="6">
+              <h4>Step 6 — Booking Summary</h4>
+              <p class="booking-step-lead">Please review your details before submitting your request.</p>
+              <div class="info-box">
+                <ul class="summary-list">
+                  <li><span>Patient Name</span><strong id="summaryName">—</strong></li>
+                  <li><span>Department</span><strong id="summaryDepartment">—</strong></li>
+                  <li><span>Doctor</span><strong id="summaryDoctor">—</strong></li>
+                  <li><span>Appointment Date</span><strong id="summaryDate">—</strong></li>
+                  <li><span>Appointment Time</span><strong id="summaryTime">—</strong></li>
+                  <li><span>Contact Information</span><strong id="summaryContact">—</strong></li>
+                </ul>
+              </div>
+              <span class="demo-note mt-3"><i class="bi bi-info-circle"></i> Submitting creates a demonstration request only — no real booking is stored.</span>
+              <div class="booking-actions">
+                <button type="button" class="btn-outline-blue" data-prev><i class="bi bi-arrow-left"></i> Back to Edit</button>
+                <button type="button" class="btn-medical" id="confirmBookingBtn"><i class="bi bi-check-circle"></i> Confirm Appointment</button>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <!-- ==================== SUCCESS SCREEN ==================== -->
+        <div class="booking-shell" id="bookingSuccess" style="display:none" data-animate>
+          <div class="success-screen">
+            <span class="success-icon"><i class="bi bi-check-circle-fill"></i></span>
+            <h3>Appointment Request Submitted Successfully!</h3>
+            <p class="text-secondary mx-auto" style="max-width:620px">Your request has been recorded for this demonstration. Our team would normally contact you to confirm the details.</p>
+            <div class="booking-ref" id="successRef">MC-2026-000000</div>
+            <div class="info-box mx-auto text-start" style="max-width:620px">
+              <ul class="summary-list">
+                <li><span>Patient Name</span><strong id="successName">—</strong></li>
+                <li><span>Doctor</span><strong id="successDoctor">—</strong></li>
+                <li><span>Department</span><strong id="successDepartment">—</strong></li>
+                <li><span>Appointment Date</span><strong id="successDate">—</strong></li>
+                <li><span>Appointment Time</span><strong id="successTime">—</strong></li>
+                <li><span>Booking Status</span><strong><span class="status-pending">Pending Confirmation</span></strong></li>
+              </ul>
+            </div>
+            <span class="demo-note mt-4"><i class="bi bi-info-circle"></i> Demonstration booking — not a real confirmed medical appointment. No data is stored permanently.</span>
+            <div class="profile-actions justify-content-center mt-4">
+              <button type="button" class="btn-medical" id="viewDetailsBtn"><i class="bi bi-eye"></i> View Appointment Details</button>
+              <a href="index.html" class="btn-outline-blue"><i class="bi bi-house-door"></i> Back to Home</a>
+            </div>
+            <div class="info-box mx-auto mt-4 text-start" id="successDetails" style="display:none;max-width:620px">
+              <h5 class="mb-3">Request Details</h5>
+              <ul class="summary-list" id="successDetailsList"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== APPOINTMENT INFORMATION ==================== -->
+    <section class="section-padding">
+      <div class="container">
+        <div class="section-heading center mx-auto text-center" data-animate>
+          <span class="eyebrow">Good to Know</span>
+          <h2 class="section-title">Appointment Information</h2>
+          <p class="section-subtitle">A few simple things to make your visit smooth and stress-free.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="info-box h-100" data-animate>
+              <span class="icon"><i class="bi bi-clipboard-check"></i></span>
+              <h5>Before Your Visit</h5>
+              <ul class="intro-list mb-0">
+                <li>Arrive early for registration.</li>
+                <li>Bring relevant medical documents.</li>
+                <li>Bring identification documents.</li>
+                <li>Prepare your medical history if available.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="info-box h-100" data-animate data-delay="100">
+              <span class="icon"><i class="bi bi-journal-text"></i></span>
+              <h5>Appointment Policy</h5>
+              <ul class="intro-list mb-0">
+                <li>Patients can request appointment changes.</li>
+                <li>Cancellations can be made by phone or through the contact page.</li>
+                <li>A confirmation message follows a confirmed booking.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FAQ ==================== -->
+    <section class="section-padding bg-canvas">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-4" data-animate>
+            <span class="eyebrow">Helpful Answers</span>
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <p class="section-subtitle">Common questions about booking and managing your visit.</p>
+            <a href="contact.html" class="btn-outline-blue mt-3"><i class="bi bi-chat-dots"></i> Ask Us a Question</a>
+          </div>
+          <div class="col-lg-8" data-animate data-delay="100">
+            <div class="accordion faq-accordion" id="appointmentFaq">
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="appFaqHeading1">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#appFaq1" aria-expanded="false" aria-controls="appFaq1">How do I book an appointment?</button>
+                </h2>
+                <div id="appFaq1" class="accordion-collapse collapse" aria-labelledby="appFaqHeading1" data-bs-parent="#appointmentFaq">
+                  <div class="accordion-body">Choose a department, doctor, date and time, then enter your details and confirm. Our team would normally contact you to finalise the appointment.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="appFaqHeading2">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#appFaq2" aria-expanded="false" aria-controls="appFaq2">Can I choose my preferred doctor?</button>
+                </h2>
+                <div id="appFaq2" class="accordion-collapse collapse" aria-labelledby="appFaqHeading2" data-bs-parent="#appointmentFaq">
+                  <div class="accordion-body">Yes. Step 2 shows the doctors in your chosen department, or you can select Any Available Doctor.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="appFaqHeading3">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#appFaq3" aria-expanded="false" aria-controls="appFaq3">Can I reschedule my appointment?</button>
+                </h2>
+                <div id="appFaq3" class="accordion-collapse collapse" aria-labelledby="appFaqHeading3" data-bs-parent="#appointmentFaq">
+                  <div class="accordion-body">Yes. Call our patient support team or send a message through the contact page with your preferred new date and time.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="appFaqHeading4">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#appFaq4" aria-expanded="false" aria-controls="appFaq4">How do I cancel an appointment?</button>
+                </h2>
+                <div id="appFaq4" class="accordion-collapse collapse" aria-labelledby="appFaqHeading4" data-bs-parent="#appointmentFaq">
+                  <div class="accordion-body">Contact us by phone or email with your name and appointment details, and our team will help you cancel or rearrange.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="appFaqHeading5">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#appFaq5" aria-expanded="false" aria-controls="appFaq5">Will I receive an appointment confirmation?</button>
+                </h2>
+                <div id="appFaq5" class="accordion-collapse collapse" aria-labelledby="appFaqHeading5" data-bs-parent="#appointmentFaq">
+                  <div class="accordion-body">In a live system, confirmation would be sent by email or SMS. This demonstration shows a Pending Confirmation status only.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="appFaqHeading6">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#appFaq6" aria-expanded="false" aria-controls="appFaq6">What should I bring to my appointment?</button>
+                </h2>
+                <div id="appFaq6" class="accordion-collapse collapse" aria-labelledby="appFaqHeading6" data-bs-parent="#appointmentFaq">
+                  <div class="accordion-body">Bring identification, insurance details if applicable, previous test results and a list of any medicines you currently take.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SUPPORT ==================== -->
+    <section class="section-padding">
+      <div class="container">
+        <div class="section-heading center mx-auto text-center" data-animate>
+          <span class="eyebrow">We Are Here to Help</span>
+          <h2 class="section-title">Contact Support</h2>
+          <p class="section-subtitle">Placeholder contact details shown for demonstration purposes.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-sm-6 col-lg-4" data-animate><div class="info-box h-100"><span class="icon"><i class="bi bi-telephone-fill"></i></span><h5>Hospital Phone</h5><p>+1 (555) 234-7890</p></div></div>
+          <div class="col-sm-6 col-lg-4" data-animate data-delay="60"><div class="info-box h-100"><span class="icon"><i class="bi bi-envelope-fill"></i></span><h5>Email Address</h5><p>care@medicarehospital.com</p></div></div>
+          <div class="col-sm-6 col-lg-4" data-animate data-delay="120"><div class="info-box h-100"><span class="icon"><i class="bi bi-geo-alt-fill"></i></span><h5>Hospital Address</h5><p>245 Wellness Avenue, Medical District, City Center</p></div></div>
+          <div class="col-sm-6 col-lg-4" data-animate><div class="info-box h-100"><span class="icon"><i class="bi bi-clock-fill"></i></span><h5>Working Hours</h5><p>Mon – Sat: 8:00 AM – 8:00 PM</p></div></div>
+          <div class="col-sm-6 col-lg-4" data-animate data-delay="60"><div class="info-box h-100"><span class="icon"><i class="bi bi-exclamation-octagon"></i></span><h5>Emergency Contact</h5><p>Emergency line: +1 (555) 911-0000 — available 24/7</p></div></div>
+          <div class="col-sm-6 col-lg-4" data-animate data-delay="120"><div class="info-box h-100"><span class="icon"><i class="bi bi-info-circle"></i></span><h5>Demonstration Notice</h5><p>All contact details above are placeholders until verified by the hospital.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CTA ==================== -->
+    <section class="section-padding-sm bg-canvas">
+      <div class="container">
+        <div class="cta-strip" data-animate>
+          <div>
+            <h3>Need Help Booking Your Appointment?</h3>
+            <p>Our patient support team is ready to assist you.</p>
+          </div>
+          <a href="contact.html" class="btn-light-medical"><i class="bi bi-chat-dots"></i> Contact Us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html"><span class="brand-mark"><i class="bi bi-heart-pulse-fill"></i></span><span>MediCare <small>Hospital</small></span></a>
+          <p>Dedicated to delivering exceptional healthcare with compassion, innovation and excellence. Your health is our greatest commitment.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="bi bi-chevron-right"></i> Home</a></li>
+            <li><a href="about.html"><i class="bi bi-chevron-right"></i> About Us</a></li>
+            <li><a href="doctors.html"><i class="bi bi-chevron-right"></i> Our Doctors</a></li>
+            <li><a href="departments.html"><i class="bi bi-chevron-right"></i> Departments</a></li>
+            <li><a href="contact.html"><i class="bi bi-chevron-right"></i> Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Medical Services</h5>
+          <ul class="footer-links">
+            <li><a href="services.html"><i class="bi bi-chevron-right"></i> Cardiology</a></li>
+            <li><a href="services.html"><i class="bi bi-chevron-right"></i> Neurology</a></li>
+            <li><a href="services.html"><i class="bi bi-chevron-right"></i> Pediatrics</a></li>
+            <li><a href="services.html"><i class="bi bi-chevron-right"></i> Dentistry</a></li>
+            <li><a href="services.html"><i class="bi bi-chevron-right"></i> Orthopedics</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Contact Information</h5>
+          <ul class="footer-contact">
+            <li><i class="bi bi-geo-alt-fill"></i><span>245 Wellness Avenue,<br />Medical District, City Center</span></li>
+            <li><i class="bi bi-telephone-fill"></i><span>+1 (555) 234-7890</span></li>
+            <li><i class="bi bi-envelope-fill"></i><span>care@medicarehospital.com</span></li>
+            <li><i class="bi bi-clock-fill"></i><span><strong>Working Hours</strong><br />Mon – Sat: 8:00 AM – 8:00 PM<br />Emergency: 24 / 7</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span data-year>2026</span> MediCare Hospital. All rights reserved.</p>
+        <p><a href="#">Privacy Policy</a> &nbsp;·&nbsp; <a href="#">Terms of Service</a> &nbsp;·&nbsp; <a href="#">Accessibility</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/navigation.js"></script>
+  <script src="../assets/js/validation.js"></script>
+  <script src="../assets/js/doctors.js"></script>
+  <script src="../assets/js/appointment.js"></script>
+</body>
+</html>
